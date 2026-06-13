@@ -1,0 +1,9 @@
+surrogate_env/
+data/raw/
+data/processed/
+results/
+__pycache__/
+*.pyc
+*.npz
+*.npy
+.DS_Store
